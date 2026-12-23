@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository when referring to the project. Credit specific contributions separately using their authors and exact commits."
+title: "Humanity’s Homework · HH-02 · Solve climate change"
+authors:
+  - family-names: Warren
+    given-names: Matt
+    website: https://www.mattwarren.co/matt-warren-bio/
+repository-code: https://github.com/mfwarren/humanitys-homework-climate
+url: https://www.mattwarren.co/humanitys-homework/
+abstract: "How can we solve climate change in a way the world can afford?"
+keywords:
+  - open research
+  - human-AI collaboration
+  - Climate
