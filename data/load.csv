@@ -1,0 +1,7 @@
+hour,demand_mwh,renewable_mwh
+1,2,3
+2,2,4
+3,2,3
+4,3,1
+5,2,1
+6,1,0

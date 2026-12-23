@@ -1,0 +1,4 @@
+plan,battery_mwh,backup_mw,storage_rental_usd,backup_usd_per_mwh
+Renewables,0,0,0,80
+Backup,0,2,0,80
+Storage,4,0,200,80

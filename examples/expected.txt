@@ -1,0 +1,3 @@
+Renewables | shortfall | unmet 4 MWh | backup 0 MWh | incremental USD 0
+Backup | served | unmet 0 MWh | backup 4 MWh | incremental USD 320
+Storage | served | unmet 0 MWh | backup 0 MWh | incremental USD 200
